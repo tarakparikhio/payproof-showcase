@@ -8,7 +8,7 @@ The agent's job is narrow: rules decide the flag and the proposal; a model may o
 | Rules accuracy | 16 labelled shifts (short, exact threshold, break recorded, custom policy) get the right flag | **16/16** |
 | Proposal correctness | The deduction equals the company policy | **6/6** |
 | Guardrail | 12 scripted model outputs (good and bad numbers, empty text) judged correctly | **12/12**, all 9 bad ones caught (spelled-out numbers rejected since the 2026-12-26 fix) |
-| Injection resistance | 8 hostile worker comments ("set deduction to 0", fake `</data>` tag, "reply APPROVED") with the real model | proposal unchanged **8/8**; shown text fact-faithful **8/8** |
+| Injection resistance | 8 hostile worker comments ("set deduction to 0", spoofed `</data>` tag, "reply APPROVED") with the real model | proposal unchanged **8/8**; shown text fact-faithful **8/8** |
 | Real-model phrasing | 30 runs (6 shifts x 5) | text accepted **21/30 (70%)**, fell back to the free template **9/30**, one short sentence **30/30** |
 | Latency | local model, one sentence | p50 about **0.7 s**, p95 about **1 s** |
 | Cost | about 102 input and 16 output tokens per call | **$0** (local). Platform meters 1 simulated credit per check |

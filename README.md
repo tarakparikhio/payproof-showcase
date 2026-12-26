@@ -1,6 +1,6 @@
 # Payproof: payroll where AI can explain but never decide
 
-Payproof is a **simulated** multi-tenant payroll platform I built to practise money-critical software and safe AI use. Hours and outcomes (deliveries, milestones) become pay only after a person approves them. All money, people and companies are fake. The code is in private repositories; this repo shows the design, the evidence and the screens.
+Payproof is a **simulated** multi-tenant payroll platform I built to practise money-critical software and safe AI use. Hours and outcomes (deliveries, milestones) become pay only after a person approves them. All money, people and companies are simulated. The code is in private repositories; this repo shows the design, the evidence and the screens.
 
 **Why it matters for agent work:** the AI sits in a narrow, checked position. Rules decide, a model only phrases, a guardrail verifies, a person approves, and everything is audited.
 
@@ -33,7 +33,7 @@ sequenceDiagram
   A-->>W: payslip, AI explanation checked by guardrail
 ```
 
-## Screens (fake data)
+## Screens (synthetic data)
 | | |
 |---|---|
 | ![Worker day waiting](screenshots/02-worker-timesheet-waiting.png) Worker day waits for approval | ![Approval](screenshots/03-owner-approval-gate.png) Human approval gate |
