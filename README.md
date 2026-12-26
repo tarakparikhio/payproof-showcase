@@ -66,3 +66,11 @@ Simulated data, local model (`llama3.2:3b`), cost $0. Details and method in [doc
 Local-first: no cloud deployment yet. Small evaluation sample, one small model, one task. Hindi and Gujarati text uses templates awaiting native review.
 
 Licence: view-only, see [LICENSE](LICENSE). Simulated software; do not use for real payroll.
+
+## Repository map
+| Path | Contents |
+|---|---|
+| `docs/` | Evaluation write-up and design notes |
+| `eval/` | Evaluation script and `results.json` |
+| `screenshots/` | Screens with synthetic data |
+| [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) | Policies and history |
