@@ -1,0 +1,4 @@
+# 0001 Rules decide, the model phrases, a person approves
+**Context.** Payroll errors cost real people money, and models can invent numbers or follow injected instructions.
+**Decision.** Plain code decides every flag and proposal (for example "deduct the policy break"). A model may only write one explanatory sentence from a fenced facts block; worker-written text is fenced as untrusted data and the instruction comes last. A guardrail accepts the sentence only if every number in it is in the facts and it contains no spelled-out number; otherwise a reviewed template answers. The model has no write path. If it is down or slow, the template answers and pay continues. AI use is metered and labelled.
+**Consequences.** A wrong model answer costs a template, not money. Injection can change wording at most. Cost: about 30% of small-model sentences fall back. Found and closed by the eval: a digit-only check let "seventy-five" through.

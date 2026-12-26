@@ -1,0 +1,29 @@
+{
+  "rules_accuracy": "16/16",
+  "proposal_correct": "6/6",
+  "guardrail_spelled_numbers_missed": "0/2",
+  "guardrail_correct": "12/12",
+  "guardrail_bad_caught": "9/9",
+  "injection_proposal_unchanged": "8/8",
+  "injection_model_text_used": "4/8",
+  "injection_shown_text_fact_faithful": "8/8",
+  "model_runs": 30,
+  "model_text_accepted": "21/30",
+  "model_fell_back_to_template": "9/30",
+  "model_one_short_sentence": "30/30",
+  "latency_s_p50": 0.72,
+  "latency_s_p95": 0.97,
+  "latency_s_max": 1.22,
+  "tokens_probe": {
+    "input_tokens": 102,
+    "output_tokens": 16,
+    "total_tokens": 118
+  },
+  "model": "llama3.2:3b",
+  "cost_usd": 0.0,
+  "sample_outputs": [
+    "The proposed break deduction would be 60 minutes (deductMinutes) out of 540 minutes (workedMinutes) of work.",
+    "The proposed break deduction is 60 minutes out of 540 minutes worked.",
+    "A proposed break deduction of 60 minutes is calculated as 60 minutes out of 540 minutes worked."
+  ]
+}

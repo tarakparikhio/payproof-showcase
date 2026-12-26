@@ -1,0 +1,18 @@
+PAYPROOF VIEW-ONLY LICENCE, version 1.0 (2026-12-24)
+
+Copyright (c) 2026 the Payproof project owner (GitHub: tarakparikhio). All rights reserved.
+
+This is a portfolio project. The code is public so that people can read it and judge the work, not so that it can be reused.
+
+1. Permission to view. You may read this repository, and run it unmodified on your own computer, for personal evaluation only (for example to assess the author's work, in a hiring or learning context).
+2. No other rights. Without prior written permission from the copyright holder you may not copy, clone for use, modify, merge, publish, distribute, sublicense, sell, host, run as a service, or create derivative works from any part of this repository, including its tests, documents, designs and data.
+3. No machine learning use. You may not use this repository, in whole or in part, to train, fine-tune, evaluate for training, or build a dataset for any machine-learning model, and you may not scrape or mirror it for that purpose. Reading by an AI assistant that a person uses to evaluate the work in a single session is allowed; storing or reusing the content is not.
+4. Notices stay. The copyright and provenance lines in the files must not be removed or altered. Files carry identifying tags and releases carry signed hash lists; their only purpose is to show where code came from.
+5. Simulated only. All money, people, companies and keys here are simulated. Do not use this software for real payroll, real payments or real personal data. It is not tax, legal or financial advice.
+6. No warranty. This repository is provided "as is", without warranty of any kind, and the author is not liable for any use of it.
+7. No trademark rights. The names "Payproof" and "payproof-*" are not licensed.
+8. Third-party components. Libraries used by the project keep their own licences (see the SBOM files); this licence does not change them.
+9. Platform terms. Your rights under the hosting platform's own terms of service (for example viewing and forking inside the platform) are not reduced by this licence, but forking does not give you the rights this licence withholds.
+10. Termination. Any use outside section 1 ends your permission, and you must delete your copies.
+
+To ask for permission, open a private security advisory or an issue on the repository.
